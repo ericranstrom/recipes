@@ -4,7 +4,7 @@ tags:
   - american
   - snack
   - make-ahead
-servings: about 10 cups
+servings: about 12 cups
 active_time: 15 min
 total_time: 1 hr 30 min (includes cooling)
 source: https://sallysbakingaddiction.com/spicy-honey-chex-mix/
@@ -21,6 +21,7 @@ Crunchy, sticky-sweet snack mix in a buttery honey, BBQ, and jalapeño hot sauce
 - 2 cups Honey Chex
 - 2 cups Honeycomb cereal
 - 2 cups Bugles
+- 2 cups pretzels, preferably the square grid kind (the little holes catch more sauce)
 - 2 cups cashews
 
 ### Honey BBQ sauce
@@ -43,7 +44,7 @@ Crunchy, sticky-sweet snack mix in a buttery honey, BBQ, and jalapeño hot sauce
 
 1. Heat the oven to 275°F.
 2. Line 2 baking sheets with parchment.
-3. Combine the Wheat Chex, Honey Chex, Honeycomb, Bugles, and cashews in a big mixing bowl.
+3. Combine the Wheat Chex, Honey Chex, Honeycomb, Bugles, pretzels, and cashews in a big mixing bowl.
 4. Put all the sauce ingredients in a saucepan over medium heat.
 5. Stir until the butter melts and everything is combined.
 6. Pour the sauce over the snack mix.
