@@ -18,7 +18,7 @@
         {%- if m.source is string and m.source.startswith("http") -%}
           <a href="{{ m.source }}" rel="noopener">{{ m.source.split("/")[2] | replace("www.", "") }}</a>
         {%- else -%}
-          {{ m.source | capitalize }}
+          {{ m.source[:1] | upper }}{{ m.source[1:] }}
         {%- endif -%}
       </dd></div>
     {% endif %}
